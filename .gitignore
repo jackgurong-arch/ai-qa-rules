@@ -1,0 +1,14 @@
+# Playwright & Auth state (never commit credentials or session state)
+.auth/
+test-results/
+playwright-report/
+blob-report/
+
+# Dependencies & Environment
+node_modules/
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
