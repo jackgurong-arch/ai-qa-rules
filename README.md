@@ -24,6 +24,7 @@ ai-qa-rules/
 ├── SAFE_GUARD.md                          # [门禁] 高危文件白名单 + 多文件 Diff 门禁 + 2 次失败熔断模板
 ├── 3_LAYER_RULES_TEMPLATE.md              # [架构] L1 项目宪章 / L2 模块防雷 / L3 单次任务 3 层规则模板
 ├── examples/
+│   ├── pstack-qa-lab/                     # [实验靶场] 零外网依赖本地结账 Bug 复现环境与 1 条命令 pstack 挂载脚本
 │   └── playwright/
 │       ├── auth.setup.ts                  # 15 行脱敏 storageState 鉴权复用示例
 │       └── playwright.config.example.ts   # 挂载 dependencies: ['setup'] 与 storageState 配置示例

@@ -1,0 +1,19 @@
+{
+  "name": "pstack-qa-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Swag Labs checkout mini-app and Playwright E2E test suite",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "playwright test",
+    "test:core": "playwright test tests/core-regression.spec.ts",
+    "test:checkout": "playwright test tests/checkout-flow.spec.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

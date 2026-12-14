@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swag Labs Mini Checkout</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Swag Labs</div>
+      <div class="cart-pill">
+        <span>Cart</span>
+        <span class="cart-badge" data-test="shopping-cart-badge">1</span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel" data-test="cart-panel">
+        <h1>Your Cart</h1>
+        <div class="cart-item" data-test="cart-item">
+          <div>
+            <div class="item-name" data-test="inventory-item-name">Sauce Labs Backpack</div>
+            <div class="item-desc">carry.allTheThings() with the sleek, streamlined Sly Pack.</div>
+          </div>
+          <div class="item-actions">
+            <span class="item-price" data-test="inventory-item-price">$29.99</span>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-test="remove-sauce-labs-backpack"
+            >
+              Remove
+            </button>
+          </div>
+        </div>
+        <div class="empty-note hidden" data-test="empty-cart-note">Your cart is empty.</div>
+        <div class="panel-footer">
+          <button type="button" class="btn btn-primary" data-test="checkout">Checkout</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-test="checkout-info-panel">
+        <h1>Checkout: Your Information</h1>
+        <div class="form-grid">
+          <label class="field">
+            <span>First Name</span>
+            <input type="text" data-test="firstName" placeholder="First Name" />
+          </label>
+          <label class="field">
+            <span>Last Name</span>
+            <input type="text" data-test="lastName" placeholder="Last Name" />
+          </label>
+          <label class="field">
+            <span>Zip/Postal Code</span>
+            <input type="text" data-test="postalCode" placeholder="Zip/Postal Code" />
+          </label>
+        </div>
+        <div class="error-banner hidden" data-test="error"></div>
+        <div class="panel-footer">
+          <button type="button" class="btn btn-secondary" data-test="cancel-checkout">Cancel</button>
+          <button type="button" class="btn btn-primary" data-test="continue">Continue</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-test="overview-panel">
+        <h1>Checkout: Overview</h1>
+        <div class="summary-card">
+          <div class="summary-row">
+            <span>Recipient</span>
+            <strong data-test="summary-recipient"></strong>
+          </div>
+          <div class="summary-row">
+            <span>Postal Code</span>
+            <strong data-test="summary-postal"></strong>
+          </div>
+          <div class="summary-row">
+            <span>Item Total</span>
+            <strong data-test="summary-total">$29.99</strong>
+          </div>
+        </div>
+        <div class="panel-footer">
+          <button type="button" class="btn btn-secondary" data-test="back-to-info">Back</button>
+          <button type="button" class="btn btn-primary" data-test="finish">Finish</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-test="complete-panel">
+        <h1 data-test="complete-header">Thank you for your order!</h1>
+        <p class="complete-text">
+          Order confirmed for <strong data-test="complete-recipient"></strong>.
+        </p>
+        <div class="panel-footer">
+          <button type="button" class="btn btn-primary" data-test="back-home">Back Home</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
